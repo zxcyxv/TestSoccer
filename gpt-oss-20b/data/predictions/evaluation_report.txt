@@ -1,0 +1,40 @@
+
+================================================================================
+GPT-OSS-20B EVALUATION REPORT
+================================================================================
+
+PRIMARY METRIC
+--------------
+Mean Euclidean Distance: 23.9273
+
+SECONDARY METRICS
+-----------------
+RMSE (X-coordinate): 18.3876
+RMSE (Y-coordinate): 20.5529
+
+BASELINE COMPARISON
+-------------------
+LightGBM (33 features):     15.2900
+GPT-OSS-20B:                23.9273
+Improvement:                -8.6373 (-56.49%)
+
+TARGET
+------
+Target (competition goal):  12.0000
+Distance to target:         11.9273
+
+SAMPLE STATISTICS
+-----------------
+Total samples:              50
+
+CONFIDENCE DISTRIBUTION
+-----------------------
+Medium    :    43 ( 86.0%)
+Failed    :     6 ( 12.0%)
+Unknown   :     1 (  2.0%)
+
+PERFORMANCE BY CONFIDENCE
+-------------------------
+Medium    : 22.4713 (43 samples)
+
+================================================================================

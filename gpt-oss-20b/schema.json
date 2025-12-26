@@ -1,0 +1,28 @@
+{
+  "type": "object",
+  "properties": {
+    "reasoning": {
+      "type": "string",
+      "description": "Step-by-step tactical analysis of the situation leading to the prediction"
+    },
+    "predicted_x": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 105,
+      "description": "Predicted x-coordinate (0-105m along field length)"
+    },
+    "predicted_y": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 68,
+      "description": "Predicted y-coordinate (0-68m along field width)"
+    },
+    "confidence_level": {
+      "type": "string",
+      "enum": ["High", "Medium", "Low"],
+      "description": "Confidence in the prediction"
+    }
+  },
+  "required": ["reasoning", "predicted_x", "predicted_y", "confidence_level"],
+  "additionalProperties": false
+}
